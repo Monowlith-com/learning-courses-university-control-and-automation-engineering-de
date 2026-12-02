@@ -2,9 +2,9 @@
 document_id: university_control_and_automation_engineering_de:introduction
 series_id: university_control_and_automation_engineering_de:_index
 series_part: 1
-document_version: 1.0.4
+document_version: 1.0.5
 created: '2026-11-29'
-updated: '2026-11-29'
+updated: "2026-12-02"
 title: Einführung – Regelungs- und Automatisierungstechnik
 author: Stephan Kühn
 document_type: Einführung
@@ -70,5 +70,5 @@ Regelungs- und Automatisierungstechnik verbindet somit die Beschreibung eines Pr
 - [TH Bingen – Automation and Control Engineering](https://www.th-bingen.de/studium/bachelor/automation-and-control-engineering) · Studiengang im Detail; curriculare Einordnung · Zuletzt abgerufen: 2026-11-29
 - [TU Dresden – Mechatronics](https://tu-dresden.de/ing/elektrotechnik/rst/studium/studiengaenge-neu/mechatronik) · MT-12 13 01, MT-M04-G; curriculare Einordnung · Zuletzt abgerufen: 2026-11-29
 - [KIT – DPE Lehrangebote](https://www.mvm.kit.edu/7130.php) · Bachelor-/Masterstudium; curriculare Einordnung · Zuletzt abgerufen: 2026-11-29
-- [Lucia / Fiedler – Basics of model predictive control](https://www.do-mpc.com/en/latest/theory_mpc.html) · Basics of model predictive control; Horizont, Nebenbedingungen und Wiederoptimierung · Zuletzt abgerufen: 2026-11-29
+- [Lucia / Fiedler – Basics of model predictive control](https://www.do-mpc.com/en/latest/theory_mpc.html) · Basics of model predictive control; Horizont, Nebenbedingungen und Wiederoptimierung · Zuletzt abgerufen: 2026-12-02
 - [NIST SP 800-82 Rev. 3 – Guide to Operational Technology Security](https://csrc.nist.gov/pubs/sp/800/82/r3/final) · Final, 28.09.2023; Rev. 4 am Abrufdatum nur Entwurf; Überblick, keine Normfreigabe · Zuletzt abgerufen: 2026-11-29
